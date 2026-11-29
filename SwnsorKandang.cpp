@@ -63,3 +63,5 @@ int main()
    delete[] suhu; // bebaskan memori
    return 0;
 }
+
+Cout << "dzakwan tampan" << endl
